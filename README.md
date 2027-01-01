@@ -10,7 +10,56 @@
 
 **Saves tokens and makes Claude faster** at video editing and at working on your computer. It sees the screen and videos as motion and hears sound, so it acts and carries on instead of stopping for a screenshot after every step. Measured: **62% fewer tokens** for work on the screen, **83% fewer** for watching video.
 
-[بالعربي](#بالعربي) · [English](#english)
+**[طريقة التثبيت](#طريقة-التثبيت)** · [بالعربي](#بالعربي) · **[Install](#install)** · [English](#english)
+
+---
+
+<!-- github only --><div dir="rtl"><!-- /github only -->
+
+## طريقة التثبيت
+
+**محتاج مرة واحدة بس:** ويندوز 10 أو 11، و[تطبيق Claude للكمبيوتر](https://claude.com/download)، و[Node.js](https://nodejs.org) (نزّله وثبّته زي أي برنامج).
+
+1. افتح تطبيق Claude على الكمبيوتر، ومن القايمة الجانبية اختار **Customize** ثم **Plugins**.
+2. اضغط **Add marketplace** والزق الرابط ده:
+
+   ```
+   https://github.com/3zozelmasry/super-mz
+   ```
+
+3. هتلاقي **Super Mz** ظهرت. افتحها واضغط **Install**.
+4. اقفل تطبيق Claude وافتحه تاني.
+5. ابدأ شات جديد وجرّب: «شوف شاشتي بـ Super Mz».
+
+من هنا بتشتغل لوحدها مع كل محادثة. أول مرة ممكن Claude يستأذنك ينزّل برنامج ffmpeg (39 ميجا، مرة واحدة بس).
+
+- **التحديثات:** شغّل **Sync automatically** في نفس الصفحة، وأي نسخة جديدة هتوصلك لوحدها.
+- **تثبيت من ملف:** [نزّل super-mz.plugin](https://github.com/3zozelmasry/super-mz/releases/latest/download/super-mz.plugin)، وفي صفحة **Plugins** اختار رفع ملف واختاره.
+- **تشيلها:** افتحها من **Plugins** واضغط **Remove**.
+
+<!-- github only --></div><!-- /github only -->
+
+## Install
+
+**You need, once:** Windows 10 or 11, the [Claude desktop app](https://claude.com/download) and [Node.js](https://nodejs.org).
+
+1. In the Claude desktop app open **Customize** in the sidebar, then **Plugins**.
+2. Choose **Add marketplace** and paste:
+
+   ```
+   https://github.com/3zozelmasry/super-mz
+   ```
+
+3. Open **Super Mz** in the list and press **Install**.
+4. Close the Claude app and open it again.
+5. Start a new chat and say "watch my screen with Super Mz".
+
+From then on it works by itself in every conversation. The first time, Claude may ask to download ffmpeg (39 MB, once).
+
+- **Updates:** turn on **Sync automatically** on the same page.
+- **From a file:** [download super-mz.plugin](https://github.com/3zozelmasry/super-mz/releases/latest/download/super-mz.plugin) and choose the upload option on the **Plugins** page.
+- **In Claude Code:** `/plugin marketplace add 3zozelmasry/super-mz`, then `/plugin install super-mz@super-mz`.
+- **Remove it:** open it under **Plugins** and press **Remove**.
 
 ---
 
@@ -61,30 +110,6 @@
 **ودان للمونتاج.** بيسمع الصوت ويعرف إيه اللي بيحصل إمتى: ووش، خبطة، باب، كلام، موسيقى. ويقولك أنهي قطعة مالهاش صوت، وأنهي صوت سابق أو متأخر وبكام.
 
 **بيركّب الصوت مظبوط.** مؤثرات على القطعات، وموسيقى إيقاعها بيقع على اللحظة اللي تختارها وبتوطى لوحدها تحت الكلام. اللحظة المهمة في كل صوت بتنزل على وقتها بالظبط، وبمستوى طبيعي يناسب اللي حواليها. بعدها بيسمع الملف النهائي ويقيس بنفسه كل صوت نزل فين. الفيديو الأصلي مابيتلمسش، والصورة بتتنسخ زي ما هي من غير ما جودتها تقل.
-
-### محتاج إيه
-
-- تطبيق Claude للكمبيوتر، مفتوح على نفس الجهاز.
-- ويندوز 10 أو 11 (64 بت).
-- برنامج Node.js من [nodejs.org](https://nodejs.org)، أو اكتب الأمر ده في PowerShell وبعدها اقفل تطبيق Claude وافتحه تاني:
-
-  ```
-  winget install OpenJS.NodeJS.LTS
-  ```
-
-- برنامج ffmpeg: مش محتاج تثبته بنفسك. أول مرة Claude هيستأذنك وينزّله (39 ميجا، مرة واحدة بس).
-
-### التثبيت
-
-**من GitHub، والتحديثات بتوصلك لوحدها:**
-
-1. افتح Claude، وبعدين **Customize** ثم **Plugins**، واضغط **Add marketplace**.
-2. الزق العنوان ده: `https://github.com/3zozelmasry/super-mz`، وهتلاقي **Super Mz** ظهرت. اضغط **Install**.
-3. شغّل **Sync automatically** عشان أي نسخة جديدة تنزل لوحدها.
-
-**أو من ملف:** في **Plugins** اختار رفع ملف، واختار `super-mz.plugin`. الملف موجود في صفحة [Releases](../../releases/latest).
-
-بعدها ابدأ شات جديد واكتب: `شوف شاشتي بـ Super Mz`. من هنا بتشتغل لوحدها مع كل محادثة: Claude بيعرف من أولها إنها موجودة وبيستخدمها لما الشغل يحتاجها.
 
 ### جرب تقوله
 
@@ -159,24 +184,9 @@ Three skills teach Claude when and how to use them: `watch-screen`, `watch-foota
 ### Requirements
 
 - The Claude desktop app, open on the same computer.
-- Windows 10 or 11 (64-bit). Linux with X11 also works. macOS support is included but has not been tested; it needs the Screen Recording permission.
+- Windows 10 or 11 (64-bit). Linux with X11 also works. On macOS the automatic tests pass, but recording the screen there has not been tried yet; it needs the Screen Recording permission.
 - [Node.js](https://nodejs.org) 18 or newer, installed for the whole system (`winget install OpenJS.NodeJS.LTS`), then restart the Claude app.
 - ffmpeg 4.4 or newer. If there is none, Claude asks before a one-time 39 MB download of the official imageio-ffmpeg package from PyPI, checked by SHA-256.
-
-### Install
-
-**From GitHub, with updates.** In the Claude app open **Customize > Plugins > Add marketplace**, paste `https://github.com/3zozelmasry/super-mz`, and install Super Mz from the list. Turn on **Sync automatically** to get new versions.
-
-**From a file.** Download `super-mz.plugin` from [Releases](../../releases/latest) and choose the upload option under **Customize > Plugins**.
-
-**In Claude Code:**
-
-```
-/plugin marketplace add 3zozelmasry/super-mz
-/plugin install super-mz@super-mz
-```
-
-Then start a new chat and say "watch my screen with Super Mz".
 
 ### Privacy and safety
 

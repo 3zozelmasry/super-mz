@@ -86,10 +86,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           version=$(node -p "require('./package.json').version")
+          awk -v head="## $version " 'index($0, head) == 1 { on = 1; next } /^## / { on = 0 } on' CHANGELOG.md > notes.md
+          cat .github/release-footer.md >> notes.md
           if gh release view "v$version" > /dev/null 2>&1; then
-            echo "Version $version is already out."
+            echo "Version $version is already out: only its description is brought up to date."
+            gh release edit "v$version" --notes-file notes.md
             exit 0
           fi
           node scripts/pack.mjs super-mz.plugin
-          awk -v head="## $version " 'index($0, head) == 1 { on = 1; next } /^## / { on = 0 } on' CHANGELOG.md > notes.md
           gh release create "v$version" super-mz.plugin --target "$GITHUB_SHA" --title "Super Mz $version" --notes-file notes.md
