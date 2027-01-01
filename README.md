@@ -10,13 +10,19 @@
 
 **Saves tokens and makes Claude faster** at video editing and at working on your computer. It sees the screen and videos as motion and hears sound, so it acts and carries on instead of stopping for a screenshot after every step. Measured: **62% fewer tokens** for work on the screen, **83% fewer** for watching video.
 
-**[طريقة التثبيت](#طريقة-التثبيت)** · [بالعربي](#بالعربي) · **[Install](#install)** · [English](#english)
+**[طريقة تثبيت البلوجن على Claude](#طريقة-تثبيت-البلوجن-على-claude)** · [بالعربي](#بالعربي)
+
+**[How to install it in Claude](#how-to-install-it-in-claude)** · [English](#english)
 
 ---
 
 <!-- github only --><div dir="rtl"><!-- /github only -->
 
-## طريقة التثبيت
+## طريقة تثبيت البلوجن على Claude
+
+<!-- github only -->
+![خطوات التثبيت: افتح Customize ثم Plugins، اضغط Add marketplace والزق الرابط، اضغط Install، اقفل التطبيق وافتحه](docs/images/install-ar.png)
+<!-- /github only -->
 
 **محتاج مرة واحدة بس:** ويندوز 10 أو 11، و[تطبيق Claude للكمبيوتر](https://claude.com/download)، و[Node.js](https://nodejs.org) (نزّله وثبّته زي أي برنامج).
 
@@ -37,7 +43,11 @@
 
 <!-- github only --></div><!-- /github only -->
 
-## Install
+## How to install it in Claude
+
+<!-- github only -->
+![The steps: open Customize and Plugins, choose Add marketplace and paste the link, press Install, restart the app](docs/images/install-en.png)
+<!-- /github only -->
 
 **You need, once:** Windows 10 or 11, the [Claude desktop app](https://claude.com/download) and [Node.js](https://nodejs.org).
 

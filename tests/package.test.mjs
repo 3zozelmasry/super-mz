@@ -14,6 +14,8 @@ const root = fileURLToPath(new URL('..', import.meta.url));
 const unix = (s) => s.replaceAll('\r\n', '\n'); // some Windows checkouts have other line ends
 const read = (f) => unix(fs.readFileSync(path.join(root, f), 'utf8'));
 const json = (f) => JSON.parse(read(f));
+/** The names GitHub gives the headings of a page, for links within it. */
+const headings = (f) => [...read(f).matchAll(/^#+ (.+)$/gm)].map((m) => m[1].toLowerCase().replace(/[^\p{L}\p{M}\p{N} -]/gu, '').replaceAll(' ', '-'));
 const walk = (d) => fs.readdirSync(path.join(root, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]));
 
 test('one version everywhere, and a name that installs', () => {
@@ -66,9 +68,10 @@ test('the pages on GitHub are complete: every file they show or link to is there
     for (const [file, place] of links.map((link) => link.split('#'))) {
       const target = path.join(path.dirname(page), file);
       assert.ok(fs.existsSync(path.join(root, target)), `${page} links to ${file}`);
-      if (place) assert.ok([...read(target).matchAll(/^#+ (.+)$/gm)].some((m) => m[1].toLowerCase().replace(/[^\p{L}\p{N} -]/gu, '').replaceAll(' ', '-') === place), `${file} has no heading #${place}`);
+      if (place) assert.ok(headings(target).includes(place), `${file} has no heading #${place}`);
     }
   }
+  for (const [, place] of read('README.md').matchAll(/\]\(#([^)]+)\)/g)) assert.ok(headings('README.md').includes(place), `README.md has no heading #${place}`);
   const { plugins: [entry], name } = json('.claude-plugin/marketplace.json');
   assert.ok(read('README.md').includes(`/plugin install ${entry.name}@${name}`), 'the install line names the plugin and the marketplace');
   assert.match(read('.github/workflows/ci.yml'), /node scripts\/pack\.mjs super-mz\.plugin/);
