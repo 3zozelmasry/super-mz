@@ -16,7 +16,7 @@
 
 ---
 
-<!-- github only --><div dir="rtl"><!-- /github only -->
+<!-- github only --><div dir="rtl"><a id="install"></a><!-- /github only -->
 
 ## طريقة تثبيت البلوجن على Claude
 
