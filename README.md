@@ -22,11 +22,9 @@
 
 1. افتح تطبيق Claude على الكمبيوتر، ومن القايمة الجانبية اختار **Customize** ثم **Plugins**.
 2. اضغط **Add marketplace** والزق الرابط ده:
-
    ```
    https://github.com/3zozelmasry/super-mz
    ```
-
 3. هتلاقي **Super Mz** ظهرت. افتحها واضغط **Install**.
 4. اقفل تطبيق Claude وافتحه تاني.
 5. ابدأ شات جديد وجرّب: «شوف شاشتي بـ Super Mz».
@@ -45,11 +43,9 @@
 
 1. In the Claude desktop app open **Customize** in the sidebar, then **Plugins**.
 2. Choose **Add marketplace** and paste:
-
    ```
    https://github.com/3zozelmasry/super-mz
    ```
-
 3. Open **Super Mz** in the list and press **Install**.
 4. Close the Claude app and open it again.
 5. Start a new chat and say "watch my screen with Super Mz".
