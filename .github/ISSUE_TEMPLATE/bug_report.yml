@@ -1,0 +1,26 @@
+name: Something does not work · في حاجة مش شغالة
+description: Tell what happened. Arabic or English, both are fine. · قول إيه اللي حصل، بالعربي أو بالإنجليزي.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? · إيه اللي حصل، وكنت متوقع إيه؟
+      description: Please leave private things out of pictures of your screen. · لو هتحط صورة لشاشتك، شيل منها أي حاجة خاصة.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you ask Claude to do? · طلبت من Claude إيه؟
+      placeholder: "watch my screen with Super Mz while I open the game"
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Status
+      description: Ask Claude for the "Super Mz status" and paste the answer. · اطلب من Claude يعمل status لـ Super Mz والزق الرد هنا.
+      render: text
+    validations:
+      required: false

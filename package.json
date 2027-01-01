@@ -1,0 +1,17 @@
+{
+  "name": "super-mz",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Claude plugin: fewer tokens and fewer steps in video editing and computer use. Watch the screen and videos as motion, hear sound, and place it in exact sync.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.13"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs",
+    "test:screen": "node tests/run.mjs --screen",
+    "lint": "npx --yes eslint@9 .",
+    "pack": "node scripts/pack.mjs"
+  }
+}

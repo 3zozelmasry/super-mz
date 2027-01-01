@@ -1,0 +1,29 @@
+{
+  "name": "super-mz",
+  "displayName": "Super Mz",
+  "version": "1.2.0",
+  "description": "Saves tokens and makes Claude faster at video editing and at working on your computer: it sees your live screen and your videos as motion instead of one screenshot after another, hears sound, and places effects and music on a video in exact sync.",
+  "author": {
+    "name": "Super Mz"
+  },
+  "homepage": "https://github.com/3zozelmasry/super-mz",
+  "repository": "https://github.com/3zozelmasry/super-mz",
+  "license": "MIT",
+  "keywords": [
+    "screen",
+    "video",
+    "audio",
+    "sound-effects",
+    "video-editing",
+    "montage",
+    "sync",
+    "computer-use",
+    "gaming",
+    "ffmpeg"
+  ],
+  "network": {
+    "hosts": [
+      "files.pythonhosted.org"
+    ]
+  }
+}

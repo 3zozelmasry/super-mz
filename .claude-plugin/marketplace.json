@@ -1,0 +1,8 @@
+{
+  "name": "super-mz",
+  "owner": { "name": "Super Mz" },
+  "metadata": { "description": "Super Mz: Claude watches motion and hears sound, with fewer tokens and fewer steps." },
+  "plugins": [
+    { "name": "super-mz", "source": "./", "description": "Fewer tokens and fewer steps in video editing and computer use: see the screen and videos as motion, hear sound, and place it in exact sync.", "category": "media" }
+  ]
+}
